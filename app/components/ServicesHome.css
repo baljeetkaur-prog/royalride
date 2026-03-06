@@ -1,0 +1,188 @@
+.serviceshome-section {
+  background: #f5f5f5;
+  padding: 80px 20px;
+}
+
+.serviceshome-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.serviceshome-small-heading {
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    -webkit-text-fill-color: transparent;
+    color: #0000;
+    background: linear-gradient(#f8e6b0 0%, #e4b45c 40%, #c9851d 70%, #8f5a00 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    margin-bottom: 5px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.serviceshome-big-heading {
+    color: #000;
+    margin-top: 0;
+    margin-bottom: 50px;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+/* Cards Row */
+.serviceshome-cards {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Individual Card */
+.serviceshome-card {
+  flex: 1;
+  min-width: 280px;
+  padding: 30px 20px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Left Gradient Card */
+.gradient-card {
+  background: linear-gradient(to bottom, #ebb749, #c9851d);
+  color: #fff;
+}
+
+/* White Cards */
+.white-card {
+  background: #fff;
+  color: #333;
+}
+
+/* Icon styling */
+.serviceshome-icon {
+  font-size: 50px;
+}
+
+.yellow-icon {
+  background: linear-gradient(to bottom, #ebb749, #c9851d);
+  -webkit-background-clip: text;
+  font-size: 50px; 
+  -webkit-text-fill-color: transparent;
+}
+
+/* Card heading */
+.serviceshome-card-heading {
+  font-size: 23px;
+  font-weight: 600;
+}
+
+/* Card paragraph */
+.serviceshome-card-text {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Buttons */
+.serviceshome-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Book Ride Button - for gradient card */
+.gradient-card .serviceshome-btn {
+  background: #fff;
+  color: #c9851d;
+}
+
+.gradient-card .serviceshome-btn:hover {
+  background: #f8e6b0;
+  color: #c9851d;
+}
+
+/* White cards button */
+.white-btn {
+  background: linear-gradient(to bottom, #ebb749, #c9851d);
+  color: #fff;
+}
+
+.white-btn:hover {
+  background: linear-gradient(to bottom, #f5c86a, #d8952a);
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .serviceshome-cards {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+}
+/* Gradient icons for white cards */
+.gradient-icon {
+  font-size: 40px;
+  color: #ebb749; /* start of gradient */
+}
+
+.learn-more-btn {
+    display: inline-flex;      /* keep flex to align arrow */
+    align-items: center;       /* vertically center arrow */
+    gap: 4px;                  /* space only between text and arrow */
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+
+    color: #0000;
+    background: linear-gradient(#f8e6b0 0%, #e4b45c 40%, #c9851d 70%, #8f5a00 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    padding: 0;                /* remove any default padding */
+    margin: 0;                 /* remove any default margin */
+}
+/* Right arrow icon in Learn More button */
+.arrow-icon {
+  font-size: 14px;
+  margin-left: 2px;
+}
+.gradient-card .text-btn {
+  background: none;
+  color: #fff; /* white text */
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  transition: 0.3s ease;
+  font-size: 17px; 
+  padding: 0;
+}
+.gradient-card .text-btn:hover{
+    background: none;
+    color: #fff; 
+}
+/* Paragraph text for white cards */
+.white-card .serviceshome-card-text {
+  color: #555;
+}
+.learn-more-btn .arrow-icon {
+  color: #ebb749; /* solid yellow */
+  -webkit-text-fill-color: initial;
+}
+/* Right arrow icon in Learn More / Book Ride buttons */
+.arrow-icon {
+  font-size: 14px;
+  transition: transform 0.3s ease; /* smooth movement */
+}
+
+/* Move arrow slightly to the right on button hover */
+.learn-more-btn:hover .arrow-icon,
+.gradient-card .text-btn:hover .arrow-icon {
+  transform: translateX(4px); /* moves arrow 4px to the right */
+}

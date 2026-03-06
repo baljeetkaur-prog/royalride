@@ -1,0 +1,147 @@
+/* FOOTER */
+.footer {
+  background: #000;
+  padding: 80px 20px 0px;
+  color: #fff;
+}
+
+/* CONTAINER */
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 50px;
+}
+
+/* LOGO */
+.footer-logo {
+  width: 160px;
+  margin-bottom: 20px;
+}
+
+/* DESCRIPTION */
+.footer-description {
+  color: #aaa;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+/* BOOKING BUTTON */
+.footer-booking-btn {
+ color: #fff;
+    cursor: pointer;
+    background: linear-gradient(#ebb749, #c9851d);
+    border: none;
+    margin-top: 10px;
+    padding: 12px 20px;
+    font-weight: bold;
+}
+
+.footer-booking-btn:hover {
+ background: linear-gradient(to bottom, #f5c86a, #d8952a);
+}
+
+/* HEADINGS */
+.footer-heading {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* LINKS */
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  color: #aaa;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.footer-links li:hover {
+  color: #fff;
+}
+
+/* YELLOW ARROW */
+.footer-arrow {
+  color: #ebb749;
+  font-size: 12px;
+}
+
+/* CONTACT ITEMS */
+.footer-contact-item {
+  color: #aaa;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-icon {
+  color: #ebb749;
+}
+
+/* SOCIAL ICONS */
+.footer-socials {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.footer-socials svg {
+  cursor: pointer;
+  color: #aaa;
+  transition: 0.3s ease;
+}
+
+.footer-socials svg:hover {
+  color: #ebb749;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
+/* Bottom Bar */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 20px;
+  padding: 20px 0;
+  text-align: center;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.footer-dev-link {
+    -webkit-text-fill-color: transparent;
+    color: #0000;
+    background: linear-gradient(#f8e6b0 0%, #e4b45c 40%, #c9851d 70%, #8f5a00 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    margin-bottom: 5px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    
+}
+
+.footer-dev-link:hover {
+  color: #fff;
+}

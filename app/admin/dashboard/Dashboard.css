@@ -1,0 +1,231 @@
+/* Dashboard.css */
+
+/* ===== Dashboard Layout ===== */
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  background-color: #f8f9fa;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #fff;
+  border-right: 1px solid #ccc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.logo-container {
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.nav {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-left: 20px;
+}
+
+/* Sidebar Links */
+.nav-item {
+  display: flex;
+  align-items: center;
+  color: #000; /* link text color */
+  font-size: 16px;
+  cursor: pointer;
+  padding: 5px 10px;
+  transition: background 0.2s;
+
+  text-decoration: none; /* remove underline */
+}
+
+.nav-item svg {
+  color: #6c757d; /* icon color grey */
+  margin-right: 10px;
+  min-width: 20px;
+}
+
+.nav-item:hover {
+  background: #f0f0f0;
+}
+
+/* Submenu inside sidebar */
+.submenu {
+  display: flex;
+  flex-direction: column;
+  padding-left: 20px; /* slight indent */
+  margin: 0; /* remove extra top/bottom margin */
+}
+.sub-nav-item {
+  padding: 4px 10px; /* smaller vertical padding */
+  cursor: pointer;
+  color: #000;
+  font-size: 14px;
+  transition: background 0.2s;
+  text-decoration: none;
+}
+
+.sub-nav-item:hover {
+  background-color: #dfe3e6; /* slightly darker grey on hover */
+}
+.sub-nav-item svg {
+  color: #6c757d; /* submenu icon color if any */
+  margin-right: 5px;
+}
+
+.sub-nav-item:hover {
+  background-color: #f0f0f0;
+}
+
+/* Main Area */
+.main-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Topbar */
+.topbar {
+  height: 60px;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  border-bottom: 1px solid #ccc;
+  position: relative;
+}
+
+.topbar-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+  z-index: 10;
+}
+
+/* Avatar */
+.avatar-container {
+  position: relative;
+  cursor: pointer;
+}
+
+.avatar-container svg {
+  color: #6c757d; /* avatar icon grey */
+}
+
+/* Dropdown */
+.dropdown {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  z-index: 100;
+  min-width: 150px;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #000; /* dropdown text */
+  transition: background 0.2s;
+}
+
+.dropdown-item svg {
+  color: #6c757d; /* icon grey */
+  margin-right: 10px;
+}
+
+.dropdown-item:hover {
+  background-color: #f0f0f0;
+}
+
+/* Dashboard Content */
+.content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.cards-container {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #f5f5f5;
+  padding: 20px;
+  flex: 1 1 200px;
+  min-width: 200px;
+}
+/* Avatar */
+.avatar-container svg {
+  color: #6c757d; /* avatar icon grey */
+}
+
+/* Dropdown hover fix */
+.dropdown-item:hover {
+  background-color: #f0f0f0; /* keep light grey background */
+  color: #000; /* keep text black on hover */
+}
+
+.dropdown-item:hover svg {
+  color: #6c757d; /* keep icon grey on hover */
+}
+/* Dashboard.css */
+
+.dashboard-page {
+  max-width: 1200px;
+  margin: 10px auto;
+  padding: 40px;
+  font-family: "Inter", sans-serif;
+  color: #333;
+}
+
+.dashboard-page h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.dashboard-page p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Cards Container */
+.cards-container {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* Individual Card */
+.card {
+  flex: 1;
+  min-width: 250px;
+  padding: 25px;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  transition: background 0.2s ease;
+}
+
+.card:hover {
+  background: #f5f5f5;
+}

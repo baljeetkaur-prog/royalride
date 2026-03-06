@@ -1,0 +1,186 @@
+.floating-container {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  z-index: 999;
+}
+/* WhatsApp Button */
+.whatsapp-btn {
+  position: relative;
+  width: 55px;
+  height: 55px;
+  background: #25d366;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+  animation: whatsapp-incoming 2s infinite;
+  z-index: 1;
+}
+
+/* Outer filled pulsating circles (subtle, smaller) */
+.whatsapp-btn::before,
+.whatsapp-btn::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background-color: #25d366;
+  width: 50px;
+  height: 50px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.5);
+  opacity: 0.4;
+  animation: whatsapp-ring-circle 1.5s infinite;
+  z-index: -1;
+}
+
+.whatsapp-btn::after {
+  width: 65px;
+  height: 65px;
+  animation-delay: 0.75s;
+  opacity: 0.25;
+}
+
+/* Incoming call animation: pop + slow gentle rotation */
+@keyframes whatsapp-incoming {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  10% {
+    transform: translateY(-8px) rotate(0deg); /* initial pop */
+  }
+  30% {
+    transform: translateY(-4px) rotate(-10deg);
+  }
+  50% {
+    transform: translateY(-2px) rotate(10deg);
+  }
+  70% {
+    transform: translateY(-4px) rotate(-5deg);
+  }
+  90% {
+    transform: translateY(-2px) rotate(5deg);
+  }
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+/* Ring/pulse animation for outer circles (filled) */
+@keyframes whatsapp-ring-circle {
+  0% {
+    transform: translate(-50%, -50%) scale(0.5);
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.2;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.2);
+    opacity: 0;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .whatsapp-btn { width: 50px; height: 50px; font-size: 26px; }
+  .whatsapp-btn::before { width: 45px; height: 45px; }
+  .whatsapp-btn::after { width: 60px; height: 60px; }
+}
+
+@media (max-width: 576px) {
+  .whatsapp-btn { width: 44px; height: 44px; font-size: 22px; }
+  .whatsapp-btn::before { width: 40px; height: 40px; }
+  .whatsapp-btn::after { width: 55px; height: 55px; }
+}
+/* Scroll To Top Button */
+.top-btn {
+  width: 50px;
+  height: 50px;
+  background-color: #000;
+  border-radius: 50%;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: all 0.3s ease;
+}
+
+/* Chevron Arrow */
+.arrow-up {
+  width: 18px;
+  height: 18px;
+  border-left: 3px solid #fff;
+  border-top: 3px solid #fff;
+  transform: rotate(45deg);
+  margin-top: 6px; /* slight vertical alignment */
+}
+/* ========================= */
+/* Tablet Screens (≤ 992px) */
+/* ========================= */
+@media (max-width: 992px) {
+  .floating-container {
+    right: 20px;
+    bottom: 20px;
+    gap: 12px;
+  }
+
+  .whatsapp-btn {
+    width: 50px;
+    height: 50px;
+    font-size: 26px;
+  }
+
+  .top-btn {
+    width: 46px;
+    height: 46px;
+  }
+
+  .arrow-up {
+    width: 16px;
+    height: 16px;
+    border-left: 3px solid #fff;
+    border-top: 3px solid #fff;
+  }
+}
+
+
+/* ========================= */
+/* Mobile Screens (≤ 576px) */
+/* ========================= */
+@media (max-width: 576px) {
+  .floating-container {
+    right: 15px;
+    bottom: 15px;
+    gap: 10px;
+  }
+
+  .whatsapp-btn {
+    width: 44px;
+    height: 44px;
+    font-size: 22px;
+  }
+
+  .top-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .arrow-up {
+    width: 14px;
+    height: 14px;
+    border-left: 2.5px solid #fff;
+    border-top: 2.5px solid #fff;
+  }
+}

@@ -1,0 +1,113 @@
+/* AdminCarDetail.css */
+
+.admin-car-detail {
+  max-width: 1200px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 40px;
+  font-family: "Inter", sans-serif;
+  color: #333;
+}
+
+/* Title */
+.car-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Meta Section */
+.car-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 25px;
+  font-size: 14px;
+  color: #555;
+}
+
+.car-meta span {
+  font-weight: 500;
+  color: #222;
+}
+
+/* Divider */
+.admin-car-detail hr {
+  margin: 30px 0;
+  border: none;
+  border-top: 1px solid #e0e0e0;
+}
+
+/* Features */
+.car-features h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.car-features ul {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+.car-features li {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Images */
+.car-image-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.car-image-wrapper img {
+  width: 100%;
+  max-width: 350px;
+  max-height: 220px;
+  object-fit: cover;
+  border: 1px solid #e0e0e0;
+}
+
+/* Content */
+.car-content {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #444;
+}
+
+.car-content h1,
+.car-content h2,
+.car-content h3,
+.car-content h4 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.car-content p {
+  margin-bottom: 14px;
+}
+
+.car-content ul,
+.car-content ol {
+  margin-left: 20px;
+  margin-bottom: 14px;
+}
+
+.car-content img {
+  max-width: 100%;
+  margin: 15px 0;
+  border: 1px solid #e0e0e0;
+}
+
+.car-content blockquote {
+  border-left: 4px solid #000;
+  padding-left: 15px;
+  color: #666;
+  margin: 20px 0;
+}

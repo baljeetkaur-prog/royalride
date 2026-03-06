@@ -1,0 +1,140 @@
+/* Section padding */
+.testimonial-section {
+  padding: 4rem 1rem;
+}
+
+/* Heading */
+.testimonial-heading {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.testimonial-subtitle {
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    -webkit-text-fill-color: transparent;
+    color: rgba(0, 0, 0, 0);
+    background: linear-gradient(rgb(248, 230, 176) 0%, rgb(228, 180, 92) 40%, rgb(201, 133, 29) 70%, rgb(143, 90, 0) 100%) text;
+    margin-bottom: 5px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.testimonial-title {
+     color: #000;
+    margin-top: 0;
+    margin-bottom: 60px;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+/* Content wrapper for left/right */
+.testimonial-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+
+@media (min-width: 1024px) {
+  .testimonial-content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  /* Left image takes more space than right cards */
+  .testimonial-left {
+    flex: 1; /* Left image gets twice the width */
+  }
+
+  .testimonial-right {
+    flex: 1; /* Right cards take remaining space */
+  }
+}
+/* Left image */
+.testimonial-left img {
+  width: 100%;
+  height: auto;
+}
+
+/* Right testimonial boxes */
+.testimonial-right {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .testimonial-right {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Individual testimonial box */
+.testimonial-box {
+  padding: 1.5rem;
+  border: 1px solid #e2e8f0;
+  text-align: center;
+  background-color: #f5f5f5; /* ✅ add this */
+}
+
+.testimonial-box img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 0.75rem;
+}
+
+.testimonial-box h4 {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  font-size: 18px; 
+}
+
+.testimonial-box .stars {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+
+.testimonial-box p {
+ color: #555;
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+.testimonial-left {
+  position: relative; /* parent container relative */
+}
+
+.testimonial-left .google-rating {
+  position: absolute;
+  bottom: -30px;
+  right: -20px;
+  width: 170px;
+  height: auto;
+  z-index: 10;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    border-radius: 4px; 
+}
+/* Stars container */
+.stars {
+  display: flex;
+  justify-content: center;
+  gap: 4px; /* space between stars */
+  margin-bottom: 0.75rem;
+}
+
+/* Star base style */
+.star {
+  font-size: 16px;
+}
+
+/* Filled star */
+.star.filled {
+  color: #facc15; /* sharp yellow */
+}
+
+/* Empty star */
+.star.empty {
+  color: #e5e7eb; /* soft gray */
+}

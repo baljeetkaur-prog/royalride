@@ -1,0 +1,79 @@
+/* AdminLogin.css */
+
+/* Full page wrapper with grey background */
+.admin-login-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f5f5;
+}
+
+/* White login card */
+.admin-login-card {
+  background-color: #fff;
+  padding: 40px 30px;
+  width: 400px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  position: relative;
+}
+
+/* Logo at the top */
+.admin-login-logo {
+  width: 100px;
+  margin-bottom: 20px;
+  height: auto; 
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Title */
+.admin-login-title {
+  margin-bottom: 23px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Input fields */
+.admin-login-input-wrapper {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.admin-login-input {
+  width: 100%;
+  padding: 12px 40px 12px 12px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+.admin-login-input:focus{
+    outline: none; 
+}
+
+/* Eye icon for password */
+.password-toggle-icon {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #888;
+}
+
+/* Login button */
+.admin-login-button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: linear-gradient(to bottom, #ebb749, #c9851d);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.admin-login-button:hover {
+  background: linear-gradient(to bottom, #f5c86a, #d8952a);
+}

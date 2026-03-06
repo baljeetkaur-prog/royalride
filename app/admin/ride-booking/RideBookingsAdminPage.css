@@ -1,0 +1,74 @@
+/* RideBookingsAdminPage.css */
+
+/* Container */
+.ride-admin-page {
+  max-width: 1200px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 40px;
+  font-family: "Inter", sans-serif;
+  color: #333;
+}
+
+.ride-admin-page h2 {
+  margin-bottom: 30px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Table wrapper */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+/* Table */
+.ride-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+/* Table Head */
+.ride-table thead {
+  background: #f5f5f5;
+}
+
+.ride-table th {
+  text-align: left;
+  padding: 12px 14px;
+  font-weight: 500;
+  border: 1px solid #e0e0e0;
+  color: #222;
+}
+
+/* Table Body */
+.ride-table td {
+  padding: 12px 14px;
+  border: 1px solid #e0e0e0;
+  vertical-align: top;
+  color: #444;
+}
+
+/* Zebra rows */
+.ride-table tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+/* Hover */
+.ride-table tbody tr:hover {
+  background-color: #f0f0f0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ride-admin-page {
+    padding: 20px;
+  }
+
+  .ride-table th,
+  .ride-table td {
+    font-size: 13px;
+    padding: 10px;
+  }
+}

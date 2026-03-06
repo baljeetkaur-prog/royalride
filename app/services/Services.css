@@ -1,0 +1,439 @@
+/* Banner Section */
+.servicemainsec-banner {
+  width: 100%;
+  height: 60vh;
+  background: url("/images/services_banner.png") no-repeat center center/cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Black Overlay */
+.servicemainsec-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Content Centered */
+.servicemainsec-banner-content {
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+}
+
+.servicemainsec-banner-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.servicemainsec-breadcrumb {
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.servicemainsec-breadcrumb a {
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  background: linear-gradient(
+    to bottom,
+    #f8e6b0 0%,
+    #e4b45c 40%,
+    #c9851d 70%,
+    #8f5a00 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.servicemainsec-breadcrumb span:first-of-type {
+  color: #aaa;
+}
+
+.servicemainsec-breadcrumb span:last-of-type {
+  color: #b5b5b5;
+  font-weight: 500;
+}
+
+.servicemainsec-breadcrumb span {
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .servicemainsec-banner {
+    height: 40vh;
+  }
+
+  .servicemainsec-banner-content h1 {
+    font-size: 32px;
+  }
+
+  .servicemainsec-breadcrumb {
+    font-size: 14px;
+  }
+}
+
+/* Services Content Section */
+.servicemainsec-content-section {
+  padding: 80px 20px;
+}
+
+.servicemainsec-content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+/* LEFT SIDE TEXT */
+.servicemainsec-text-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.servicemainsec-small-title {
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: linear-gradient(#f8e6b0 0%, #e4b45c 40%, #c9851d 70%, #8f5a00 100%);
+  -webkit-text-fill-color: transparent;
+  color: #0000;
+  -webkit-background-clip: text;
+  background-clip: text;
+  margin-bottom: 5px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.servicemainsec-big-title {
+  color: #000;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 35px;
+  font-weight: 700;
+}
+
+.servicemainsec-paragraph {
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.7;
+}
+
+/* RIGHT SIDE FORM */
+.servicemainsec-form-right {
+  flex: 1;
+  min-width: 300px;
+}
+
+.servicemainsec-form {
+  display: flex;
+  flex-direction: column;
+  background: #f5f5f5;
+  padding: 30px;
+}
+
+.servicemainsec-form h3 {
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.servicemainsec-form-subtext {
+  color: #777;
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.servicemainsec-form input,
+.servicemainsec-form textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+}
+
+.servicemainsec-form button {
+  background: linear-gradient(#ebb749, #c9851d);
+  border: none;
+  padding: 12px 28px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #fff;
+  transition: 0.3s ease;
+  width: fit-content;
+}
+
+.servicemainsec-form button:hover {
+  background: linear-gradient(to bottom, #f5c86a, #d8952a);
+}
+
+/* Contact Info */
+.servicemainsec-contact-info {
+  margin-top: 20px;
+}
+
+.servicemainsec-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.servicemainsec-contact-icon {
+  color: #ebb749;
+  font-size: 20px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .servicemainsec-content-container {
+    flex-direction: column;
+  }
+}
+.servicemainsec-form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* applies only to inputs, textarea, button */
+}
+.servicemainsec-form input,
+.servicemainsec-form textarea,
+.servicemainsec-form button {
+  margin-top: 8px; /* or margin-bottom: 8px */
+}
+/* Support Box */
+.servicemainsec-support-box {
+  display: flex;
+  align-items: center; /* vertically centers icon with text */
+  gap: 15px;
+  margin-top: 25px;
+}
+.servicemainsec-support-icon {
+  font-size: 50px;
+  color: #ebb749; /* solid brand color */
+}
+.servicemainsec-support-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.servicemainsec-support-title {
+  font-weight: 500;
+  font-size: 15px;
+  margin: 0;
+  color: #777;
+}
+
+.servicemainsec-support-number {
+  font-weight: 600;
+  font-size: 18px;
+  margin: 0;
+  color: #000;
+}
+.servicemainsec-cards-section {
+  padding: 80px 20px;
+  background-color: #f9f9f9;
+}
+
+.servicemainsec-cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  justify-content: space-between; /* distribute cards evenly */
+  box-sizing: border-box;
+}
+
+.servicemainsec-card {
+  background: #fff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  flex: 1 1 calc(33.333% - 20px); /* 3 cards in a row, subtract gap */
+  transition: transform 0.3s, box-shadow 0.3s;
+  min-width: 280px; /* ensures cards don’t get too small on smaller screens */
+}
+
+.servicemainsec-card:hover {
+ cursor: pointer;
+}
+
+.servicemainsec-card-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.servicemainsec-card-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.servicemainsec-card-content h4 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.servicemainsec-card-content p {
+    color: #555;
+    margin-bottom: 5px;
+    line-height: 1.7;
+}
+.servicemainsec-card-button {
+  display: inline-block;
+  margin: 15px auto 15px auto; /* centers the button */
+  padding: 10px 20px;
+ background: linear-gradient(to bottom, #ebb749, #c9851d);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+
+.servicemainsec-card-button:hover {
+  background: #000;
+
+}
+.servicemainsec-card-button a {
+  color: #fff;                /* white text */
+  text-decoration: none;      /* remove underline */
+  display: block;             /* fills the button container */
+  width: 100%;                /* optional: makes link fill button */
+  height: 100%;               /* optional */
+}
+
+.servicemainsec-card-button a:hover {
+  color: #fff;                /* keeps text white on hover */
+  text-decoration: none;      /* ensures no underline on hover */
+}
+.servicemainsec-cards-header {
+  text-align: center;
+  margin-bottom: 50px; /* space between header and cards */
+}
+
+.servicemainsec-cards-header .servicemainsec-small-title {
+letter-spacing: 1px;
+    text-transform: uppercase;
+    background: linear-gradient(#f8e6b0 0%, #e4b45c 40%, #c9851d 70%, #8f5a00 100%);
+    -webkit-text-fill-color: transparent;
+    color: #0000;
+    -webkit-background-clip: text;
+    background-clip: text;
+    margin-bottom: 5px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.servicemainsec-cards-header .servicemainsec-big-title {
+    color: #000;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 35px;
+    font-weight: 700;
+}
+.servicemainsec-cta-section {
+  padding: 60px 20px; /* spacing above and below */
+}
+
+.servicemainsec-cta-container {
+  max-width: 1200px; /* same as other sections */
+  margin: 0 auto;
+  text-align: center;
+}
+
+.servicemainsec-cta-img {
+  width: 100%;      /* responsive */
+  height: auto;     /* maintain aspect ratio */
+}
+.servicemainsec-cta-section {
+  padding: 60px 20px; /* add spacing above and below */
+  position: relative; /* needed for overlay */
+}
+
+.servicemainsec-cta-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.servicemainsec-cta-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Overlay text */
+.servicemainsec-cta-overlay {
+  position: absolute;
+  top: 50%;
+  right: 100px; /* distance from right edge */
+  transform: translateY(-50%);
+  color: #000;
+  text-align: left;
+  max-width: 400px;
+}
+
+.servicemainsec-cta-overlay h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.servicemainsec-cta-overlay p {
+  font-size: 17px;
+  margin-bottom: 25px;
+  line-height: 1.5;
+  color: #555; 
+}
+
+.servicemainsec-cta-button {
+  background: linear-gradient(to bottom, #ebb749, #c9851d);
+  color: #fff;
+  border: none;
+  padding: 15px 35px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.servicemainsec-cta-button:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .servicemainsec-cta-overlay {
+    position: static;
+    transform: none;
+    text-align: center;
+    padding: 20px;
+    max-width: 100%;
+  }
+
+  .servicemainsec-cta-overlay h2 {
+    font-size: 32px;
+  }
+
+  .servicemainsec-cta-overlay p {
+    font-size: 16px;
+  }
+}

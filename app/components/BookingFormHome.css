@@ -1,0 +1,345 @@
+.bookingfhome-section {
+  background-color: #f5f5f5; /* solid light gray background */
+  width: 100%;              /* full width */
+  padding: 60px 20px;
+  position: relative;
+}
+
+.bookingfhome-overlay {
+  padding: 40px 0;
+}
+
+.bookingfhome-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 30px;
+}
+
+.bookingfhome-leftBox {
+  background: #fff;
+  padding: 30px;
+  flex: 1;
+}
+
+.bookingfhome-heading {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.bookingfhome-formGroup {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  position: relative; /* Important: dropdown positions relative to input */
+}
+.bookingfhome-label {
+  display: flex;           /* use flex to align icon and text */
+  align-items: center;     /* vertical center */
+  gap: 6px;                /* space between icon and text */
+  margin-bottom: 6px;
+  color: #666;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.bookingfhome-formGroup input {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+.bookingfhome-formGroup input:focus{
+  outline: none; 
+
+}
+
+.bookingfhome-calculateBtn {
+  margin-top: 10px;
+  padding: 12px 20px;
+  background: linear-gradient(to right, #ebb749, #c9851d);
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.bookingfhome-rightMap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.bookingfhome-routeInfo {
+  background: rgba(255,255,255,0.9);
+  padding: 15px;
+  margin-top: 10px;
+  text-align: center;
+  font-weight: 500;
+  display: flex;          /* added flex */
+  justify-content: center; /* center horizontally */
+  gap: 20px;              /* space between distance and time */
+}
+
+.bookingfhome-suggestionsList {
+  position: absolute;
+  top: 100%; /* positions it just below the input */
+  left: 0;
+  width: 100%; /* matches the input width */
+  background: #fff;
+  border: 1px solid #ccc;
+  max-height: 200px;
+  overflow-y: auto;
+  margin-top: 5px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  z-index: 1000;
+  padding: 0;
+  list-style: none;
+}
+
+.bookingfhome-suggestionsList li {
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.bookingfhome-suggestionsList li:hover {
+  background-color: #f0f0f0;
+}
+.bookingfhome-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.bookingfhome-smallHeading {
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background: linear-gradient(#f8e6b0 0%, #e4b45c 40%, #c9851d 70%, #8f5a00 100%);
+    -webkit-text-fill-color: transparent;
+    color: #0000;
+    -webkit-background-clip: text;
+    background-clip: text;
+    margin-bottom: 5px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.bookingfhome-bigHeading {
+    color: #000;
+    margin-top: 0;
+    margin-bottom: 60px;
+    font-size: 35px;
+    font-weight: 700;
+}
+/* Suggestions dropdown container */
+.bookingfhome-suggestionsList {
+  position: absolute;
+  background: #fff;
+  border: 1px solid #ccc;
+  width: 100%;
+  max-height: 200px;
+  overflow-y: auto;
+  margin-top: 5px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  z-index: 1000;
+  padding: 0;
+  list-style: none;
+}
+
+/* Each suggestion item */
+.bookingfhome-suggestionItem {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.bookingfhome-suggestionItem:hover {
+  background: #f0f0f0;
+}
+
+/* Icon styling */
+.bookingfhome-suggestionIcon {
+  color: grey;
+  margin-right: 8px;
+}
+
+/* Text styling */
+.bookingfhome-suggestionText {
+  font-size: 14px;
+  color: #333;
+}
+/* Grey labels */
+.bookingfhome-label {
+  display: block;
+  margin-bottom: 6px;
+  color: #666;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* Input wrapper for icon */
+.input-icon-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon-wrapper input {
+  width: 100%;
+  padding: 8px 10px 8px 32px; /* leave space for icon */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.label-icon {
+  color: #ccc;
+  margin-right: 5px; 
+  font-size: 16px;
+}
+.bookingfhome-routeInfo {
+  background: rgba(255,255,255,0.9);
+  padding: 15px;
+  margin-top: 10px;
+  text-align: center;
+  font-weight: 500;
+  display: flex;          
+  justify-content: center;
+  align-items: center;
+  gap: 20px; /* space between items and divider */
+}
+
+.routeInfo-item {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* space between icon and text */
+}
+
+.routeInfo-divider {
+  width: 1px;
+  height: 24px;
+  background: #ccc;
+  margin: 0 15px;
+}
+.bookingfhome-bookBtnContainer {
+  display: flex;
+  justify-content: flex-end; /* aligns button to the right */
+  margin-top: 20px;          /* space from route info */
+}
+
+.bookingfhome-bookBtn {
+  padding: 12px 20px;
+  background-color: #000;    /* black background */
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;                  /* space between text and arrow */
+  transition: background 0.3s;
+}
+
+.bookingfhome-bookBtn:hover {
+  background-color: #333;
+}
+
+.bookingfhome-bookBtn .arrow {
+  font-size: 18px;
+}
+/* ================= MOBILE RESPONSIVE FOR BOOKING FORM ================= */
+
+/* Tablet screens: <= 992px */
+@media (max-width: 992px) {
+  .bookingfhome-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .bookingfhome-leftBox,
+  .bookingfhome-rightMap {
+    flex: 1;
+  }
+
+  /* Do NOT touch font sizes of headings */
+  /* Only adjust layout and buttons */
+  .bookingfhome-calculateBtn,
+  .bookingfhome-bookBtn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Mobile screens: <= 768px */
+@media (max-width: 768px) {
+  .bookingfhome-section {
+    padding: 40px 15px;
+  }
+
+  .bookingfhome-leftBox {
+    padding: 20px;
+  }
+
+  .bookingfhome-rightMap {
+    margin-top: 20px;
+  }
+
+  /* Inputs */
+  .bookingfhome-formGroup input {
+    padding: 8px;
+  }
+
+  .bookingfhome-calculateBtn,
+  .bookingfhome-bookBtn {
+    font-size: 16px;
+    padding: 12px 20px;
+  }
+
+  /* Stack distance/time info vertically */
+  .bookingfhome-routeInfo {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .routeInfo-divider {
+    display: none;
+  }
+}
+
+/* Small mobile screens: <= 480px */
+@media (max-width: 480px) {
+  .bookingfhome-section {
+    padding: 30px 10px;
+  }
+
+  .bookingfhome-leftBox {
+    padding: 15px;
+  }
+
+  .bookingfhome-rightMap {
+    margin-top: 15px;
+  }
+
+  .bookingfhome-formGroup input {
+    padding: 6px;
+  }
+
+  .bookingfhome-calculateBtn,
+  .bookingfhome-bookBtn {
+    padding: 10px 16px;
+  }
+
+  .bookingfhome-suggestionsList li {
+    padding: 6px 10px;
+  }
+
+  .bookingfhome-routeInfo {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .routeInfo-divider {
+    display: none;
+  }
+}

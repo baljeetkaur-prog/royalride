@@ -1,0 +1,130 @@
+.aboutsec-section {
+  background: #ffffff;
+  padding: 100px 0;
+}
+
+.aboutsec-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.aboutsec-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.aboutsec-left,
+.aboutsec-right {
+  flex: 1;
+}
+
+.aboutsec-img {
+  width: 100%;
+  height: auto;
+}
+
+.aboutsec-small-heading {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+
+  /* Gold Gradient (Top Light → Bottom Dark) */
+  background: linear-gradient(
+    to bottom,
+    #f8e6b0 0%,     /* light gold top */
+    #e4b45c 40%,    /* medium gold */
+    #c9851d 70%,    /* deeper gold */
+    #8f5a00 100%    /* dark gold bottom */
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  margin-bottom:5px; 
+}
+.aboutsec-main-heading {
+  font-size: 35px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #000;
+  margin-top:0; 
+}
+
+.aboutsec-text {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+.aboutsec-buttons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+/* Shared Button Styling */
+.aboutsec-btn-primary,
+.aboutsec-btn-black {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 26px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  font-size: 15px;
+}
+
+/* Gradient Gold Button */
+.aboutsec-btn-primary {
+  background: linear-gradient(to bottom, #ebb749, #c9851d);
+  color: #fff;
+}
+
+.aboutsec-btn-primary:hover {
+  background: linear-gradient(to bottom, #f5c86a, #d8952a);
+}
+
+/* Black Button */
+.aboutsec-btn-black {
+  background: #000;
+  color: #fff;
+}
+
+.aboutsec-btn-black:hover {
+  background: #222;
+}
+
+/* Icons */
+.aboutsec-btn-icon {
+  font-size: 16px;
+}
+
+@media (max-width: 992px) {
+
+  .aboutsec-wrapper {
+    flex-direction: column;
+    text-align: left;   /* ✅ Left align text */
+  }
+
+  .aboutsec-right {
+    text-align: left;   /* extra safety */
+  }
+
+  .aboutsec-buttons {
+    justify-content: flex-start;  /* ✅ move buttons left */
+    flex-direction: row;          /* ✅ keep buttons in same row */
+  }
+
+}
+.aboutsec-btn-black {
+  text-decoration: none; /* remove underline */
+  display: inline-flex;  /* keeps icon + text aligned */
+  align-items: center;   /* vertically center icon and text */
+  justify-content: center; /* optional: center content */
+  cursor: pointer;       /* show pointer on hover */
+}

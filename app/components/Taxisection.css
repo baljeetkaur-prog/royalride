@@ -1,0 +1,294 @@
+/* ================= SECTION ================= */
+.taxi-section {
+  background: #fffbe0; 
+  width: 100%;
+  padding: 80px 20px;
+  overflow: hidden; /* prevents shaking */
+}
+
+/* ================= CONTAINER ================= */
+.taxi-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ================= TITLES ================= */
+.taxi-small-title {
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background: linear-gradient(#f8e6b0 0%, #e4b45c 40%, #c9851d 70%, #8f5a00 100%);
+    -webkit-text-fill-color: transparent;
+    color: #0000;
+    -webkit-background-clip: text;
+    background-clip: text;
+    margin-bottom: 5px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.taxi-main-title {
+    color: #000;
+    margin-top: 0;
+    margin-bottom: 50px;
+    font-size: 35px;
+    font-weight: 700;
+}
+
+/* ================= FILTER BUTTONS ================= */
+.taxi-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 50px;
+}
+
+.taxi-filter-btn {
+ background: linear-gradient(to bottom, #ebb749, #c9851d);
+  border: none;
+  color: #fff; 
+  padding: 10px 18px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.taxi-filter-btn:hover {
+  background: #000;
+  color: #fff;
+}
+
+.taxi-filter-btn.active {
+  background: #000;
+  color: #fff;
+}
+
+/* ================= SLIDER ================= */
+
+.taxi-slider-wrapper {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+
+.taxi-slider {
+  display: flex;
+  gap: 20px;
+  will-change: transform;
+  width: 100%;
+}
+
+/* ================= CARD ================= */
+
+.taxi-card {
+  flex: 0 0 calc((100% - 60px) / 4);
+  display: flex;
+  flex-direction: column;
+}
+.taxi-card:hover{
+    cursor: pointer;
+}
+
+/* ================= IMAGE SECTION ================= */
+
+.card-image-section {
+  background: radial-gradient(
+    circle at center,
+    #fffbe0 0%,
+    #f4d58a 45%,
+    #c9851d 100%
+  );
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card-image-section img {
+  max-width: 100%;
+  height: auto;
+  transition: transform 0.7s ease-in-out;
+}
+
+.taxi-card:hover .card-image-section img {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+/* ================= CONTENT ================= */
+
+.card-content {
+  background: #000;
+  color: #fff;
+  padding: 20px;
+  text-align: left;
+  display: flex;            /* add this */
+  flex-direction: column;   /* keep column */
+  justify-content: space-between; /* push button to bottom */
+  flex-grow: 1;
+}
+
+.card-content h3 {
+  margin-bottom: 8px;
+  font-size: 22px;
+  font-weight: 600;
+
+}
+
+.seats {
+  font-size: 15px;
+  margin-bottom: 15px;
+  opacity: 0.8;
+}
+
+.card-content ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.card-content li {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+/* ================= BUTTON ================= */
+
+.book-btn {
+  width: 100%;              /* FULL WIDTH */
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.7s ease-in-out;
+}
+
+.book-btn:hover {
+   background: linear-gradient(to bottom, #ebb749, #c9851d);
+   border: 1px solid transparent;
+}
+
+/* ================= PAGINATION ================= */
+
+.pagination-dots {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+  max-width: 200px;   /* limits the spacing for few dots */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #999;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dot:hover {
+  transform: scale(1.2);
+}
+
+.active-dot {
+  background: #000;
+  transform: scale(1.3);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+  .taxi-card {
+    flex: 0 0 calc((100% - 20px) / 2);
+  }
+}
+
+@media (max-width: 600px) {
+  .taxi-card {
+    flex: 0 0 100%;
+  }
+}
+.taxi-slider-wrapper {
+  overflow: hidden;
+  min-height: 450px; /* adjust according to card height */
+}
+.taxi-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.taxi-card {
+  position: relative; /* REQUIRED */
+}
+
+.taxi-overlay-link {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+/* Filters skeleton */
+.filter-skeleton {
+  display: inline-block;
+  width: 80px;
+  height: 35px;
+  background: #e0e0e0;
+  border-radius: 5px;
+  margin: 0 6px 6px 0;
+  animation: pulse 1.5s infinite;
+}
+
+/* Card skeleton */
+.skeleton-card {
+  flex: 0 0 calc((100% - 60px)/4);
+  display: flex;
+  flex-direction: column;
+}
+
+.skeleton-image {
+  height: 150px;
+  background: #e0e0e0;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  animation: pulse 1.5s infinite;
+}
+
+.skeleton-text {
+  height: 15px;
+  width: 80%;
+  background: #e0e0e0;
+  margin-bottom: 10px;
+  border-radius: 3px;
+  animation: pulse 1.5s infinite;
+}
+
+.skeleton-text.title { width: 60%; height: 20px; }
+.skeleton-text.seats { width: 40%; }
+.skeleton-text.feature { width: 90%; }
+
+.skeleton-btn {
+  height: 35px;
+  width: 100%;
+  background: #e0e0e0;
+  border-radius: 5px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+.car-name-link {
+  text-decoration: none; /* remove underline */
+  color: inherit;        /* inherit color from h3 */
+  cursor: pointer;       /* optional: pointer cursor */
+}
+
+.car-name-link h3 {
+  margin: 0;             /* optional: reset margin */
+}
